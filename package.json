@@ -1,0 +1,31 @@
+{
+  "name": "fruit-merge-expo",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "latest",
+    "@shopify/react-native-skia": "latest",
+    "expo": "latest",
+    "expo-audio": "latest",
+    "expo-haptics": "latest",
+    "expo-status-bar": "latest",
+    "matter-js": "^0.20.0",
+    "react": "latest",
+    "react-native": "latest",
+    "react-native-gesture-handler": "latest",
+    "react-native-reanimated": "latest",
+    "react-native-safe-area-context": "latest"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.6",
+    "@types/react": "latest",
+    "typescript": "^5.8.0"
+  },
+  "private": true
+}

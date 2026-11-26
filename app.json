@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Fruit Merge",
+    "slug": "fruit-merge-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFF8EC",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8EC"
+      }
+    }
+  }
+}
