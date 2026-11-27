@@ -5,14 +5,32 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "backgroundColor": "#FFF8EC",
+    "backgroundColor": "#FDF3E1",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/adaptive-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDF3E1"
+    },
     "ios": {
-      "supportsTablet": false
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ramesh.fruitmerge",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "com.ramesh.fruitmerge",
+      "versionCode": 1,
+      "permissions": [],
       "adaptiveIcon": {
-        "backgroundColor": "#FFF8EC"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FDF3E1"
       }
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "14df7338-c490-47b8-9e3d-2aef3bbeb5ce"
+      }
+    },
+    "owner": "rameshkasula"
   }
 }
